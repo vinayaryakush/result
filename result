@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Marks</title>
+    <style>
+        body {
+            margin: 40px; font-family: Georgia;  background: #faf7f7;  display: flex; justify-content: center;  min-height: 85vh
+        }
+
+        .poster {
+            width: 760px;  padding: 36px; border: 6px solid #000;  border-radius: 26px; box-shadow: 0 10px 30px #000; background: #fff
+        }
+
+        .title {
+            text-align: center;  font-size: 28px; font-weight: 600;  margin-bottom: 22px;  border: 2px solid #999;  padding: 14px; border-radius: 8px;  background: #fff
+        }
+
+        .table-frame {
+            border: 2px dashed #999; padding: 20px; border-radius: 12px; background: #fff
+        }
+
+        table {
+            width: 100%; border-collapse: collapse; font-family: Arial
+        }
+
+        th {
+            text-align: center; padding: 12px; font-weight: 700; border-bottom: 3px double #000; background: #f9f9f9
+        }
+
+        td {
+            padding: 18px 8px; text-align: center; border-right: 6px solid #000
+        }
+
+        td.name {
+            text-align: left; padding-left: 18px; font-weight: 600
+        }
+
+        tr:nth-child(odd) td {
+            background: #fafafa
+        }
+
+        @media(max-width:900px) {
+            .poster {
+                width: 92vw
+            }
+
+            .title {
+                font-size: 20px
+            }
+
+            th {
+                font-size: 14px
+            }
+
+            td {
+                padding: 12px;
+                font-size: 13px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="poster">
+        <div class="title">Marks Table</div>
+        <div class="table-frame">
+            <table>
+                <tr>
+                    <th>Student</th>
+                    <th>Maths</th>
+                    <th>Physics</th>
+                    <th>CS</th>
+                </tr>
+                <tr>
+                    <td class="name"> Vinay</td>
+                    <td>85</td>
+                    <td>72</td>
+                    <td>89</td>
+                </tr>
+                <tr>
+                    <td class="name">Sumit</td>
+                    <td>89</td>
+                    <td>82</td>
+                    <td>93</td>
+                </tr>
+                <tr>
+                    <td class="name">Dhiraj </td>
+                    <td>94</td>
+                    <td>52</td>
+                    <td>73</td>
+                </tr>
+                <tr>
+                    <td class="name">Yash </td>
+                    <td>84</td>
+                    <td>92</td>
+                    <td>83</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
